@@ -1,0 +1,232 @@
+.form {
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24,144,255,0.2);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.tagsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  min-height: 40px;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  background: #f0f0f0;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.removeTag {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #666;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.removeTag:hover {
+  color: #ff4d4f;
+}
+
+.tagInput {
+  border: none;
+  padding: 4px;
+  flex: 1;
+  min-width: 120px;
+}
+
+.tagInput:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.subtasksContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.subtask {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.subtask input[type="text"] {
+  flex: 1;
+}
+
+.removeSubtask {
+  background: none;
+  border: none;
+  padding: 4px;
+  color: #666;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.removeSubtask:hover {
+  color: #ff4d4f;
+}
+
+.addSubtask {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #f0f0f0;
+  border: none;
+  border-radius: 4px;
+  color: #666;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.addSubtask:hover {
+  background: #e0e0e0;
+}
+
+.formActions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.submitButton,
+.cancelButton {
+  padding: 8px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.submitButton {
+  background: #1890ff;
+  color: #fff;
+}
+
+.submitButton:hover {
+  background: #40a9ff;
+}
+
+.cancelButton {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.cancelButton:hover {
+  background: #e0e0e0;
+}
+
+/* Dark mode styles */
+.darkMode {
+  background: #1a1a1a;
+  color: #fff;
+}
+
+.darkMode label {
+  color: #fff;
+}
+
+.darkMode input[type="text"],
+.darkMode input[type="date"],
+.darkMode select,
+.darkMode textarea {
+  background: #2a2a2a;
+  border-color: #444;
+  color: #fff;
+}
+
+.darkMode .tagsContainer {
+  border-color: #444;
+  background: #2a2a2a;
+}
+
+.darkMode .tag {
+  background: #333;
+  color: #fff;
+}
+
+.darkMode .tagInput {
+  background: transparent;
+  color: #fff;
+}
+
+.darkMode .addSubtask {
+  background: #333;
+  color: #fff;
+}
+
+.darkMode .addSubtask:hover {
+  background: #444;
+}
+
+.darkMode .cancelButton {
+  background: #333;
+  color: #fff;
+}
+
+.darkMode .cancelButton:hover {
+  background: #444;
+} 

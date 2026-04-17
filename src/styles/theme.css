@@ -1,0 +1,128 @@
+:root {
+  /* Light mode variables */
+  --color-background: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f8f9fa;
+  --color-text-primary: #212529;
+  --color-text-secondary: #6c757d;
+  --color-border: #dee2e6;
+  --color-border-dark: #adb5bd;
+  --color-primary: #007bff;
+  --color-primary-rgb: 0, 123, 255;
+  --color-secondary: #6c757d;
+  --color-success: #28a745;
+  --color-danger: #dc3545;
+  --color-warning: #ffc107;
+  --color-info: #17a2b8;
+  --color-error: #dc3545;
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Dark mode variables */
+body.dark-mode {
+  --color-background: #121212;
+  --color-surface: #1e1e1e;
+  --color-surface-hover: #2d2d2d;
+  --color-text-primary: #e9ecef;
+  --color-text-secondary: #adb5bd;
+  --color-border: #2d2d2d;
+  --color-border-dark: #404040;
+  --color-primary: #0d6efd;
+  --color-primary-rgb: 13, 110, 253;
+  --color-secondary: #6c757d;
+  --color-success: #198754;
+  --color-danger: #dc3545;
+  --color-warning: #ffc107;
+  --color-info: #0dcaf0;
+  --color-error: #dc3545;
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Global dark mode styles */
+body.dark-mode {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+body.dark-mode .card,
+body.dark-mode .modal-content,
+body.dark-mode .dropdown-menu {
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+  background-color: var(--color-surface);
+  border-color: var(--color-primary);
+  color: var(--color-text-primary);
+}
+
+body.dark-mode .btn {
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+body.dark-mode .btn-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+body.dark-mode .table {
+  color: var(--color-text-primary);
+}
+
+body.dark-mode .table td,
+body.dark-mode .table th {
+  border-color: var(--color-border);
+}
+
+body.dark-mode .list-group-item {
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+body.dark-mode .nav-link {
+  color: var(--color-text-primary);
+}
+
+body.dark-mode .nav-link:hover {
+  color: var(--color-primary);
+}
+
+body.dark-mode .dropdown-item {
+  color: var(--color-text-primary);
+}
+
+body.dark-mode .dropdown-item:hover {
+  background-color: var(--color-surface-hover);
+  color: var(--color-text-primary);
+}
+
+/* Scrollbar styles for dark mode */
+body.dark-mode ::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+  background: var(--color-border-dark);
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-secondary);
+} 

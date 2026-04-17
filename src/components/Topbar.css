@@ -1,0 +1,44 @@
+.topbar {
+  min-height: 64px;
+  background: #fff;
+  border-bottom: 1px solid #e3e3e3;
+  z-index: 10;
+}
+.topbar-title h4 {
+  color: #222;
+  font-size: 1.3rem;
+}
+.topbar-bell {
+  cursor: pointer;
+}
+.topbar-badge {
+  font-size: 0.7rem;
+  padding: 2px 6px;
+}
+.topbar-user img {
+  border: 2px solid #e3e3e3;
+}
+.topbar-user span {
+  color: #333;
+  font-size: 1rem;
+}
+.logout-btn {
+  background: var(--color-error, #d32f2f);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  margin-left: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.logout-btn:hover {
+  background: #b71c1c;
+  color: #fff;
+}
+
+.darkMode .logout-btn {
+  background: #b71c1c;
+  color: #fff;
+} 

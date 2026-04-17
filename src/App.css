@@ -36,3 +36,436 @@
     transform: rotate(360deg);
   }
 }
+
+/* General Styles */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-primary);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Sidebar Styles */
+.sidebar-icon {
+  font-size: 1.2rem;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.sidebar-icon:hover {
+  color: var(--color-primary);
+}
+
+/* Navigation Bar Styles */
+.navbar {
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+}
+
+.nav-link {
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+/* Task Board Styles */
+.task-column {
+  min-height: 500px;
+  background-color: var(--color-surface);
+  border-radius: 4px;
+  padding: 1rem;
+  transition: background-color 0.2s;
+}
+
+.task-column.dragging-over {
+  background-color: var(--color-surface-hover);
+}
+
+/* Task Card Styles */
+.card {
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.card.dragging {
+  transform: rotate(3deg);
+  box-shadow: var(--shadow-lg);
+}
+
+.badge {
+  font-weight: 500;
+  padding: 0.5em 0.8em;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Global button styles */
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Global input styles */
+input, select, textarea {
+  font-family: inherit;
+}
+
+/* Global focus styles */
+:focus {
+  outline: none;
+}
+
+/* Global scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Calendar Styles */
+.calendar-container {
+  background: var(--color-surface);
+  border-radius: 24px;
+  padding: 32px 24px;
+  box-shadow: var(--shadow-lg);
+  margin: 2rem auto;
+  border: 2px solid var(--color-border);
+}
+
+.calendar-grid {
+  display: grid;
+  gap: 1px;
+  background: var(--color-border);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.calendar-weekday {
+  padding: 10px;
+  text-align: center;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+  background: var(--color-border);
+}
+
+.calendar-day {
+  position: relative;
+  min-height: 120px;
+  padding: 5px;
+  cursor: pointer;
+  background: var(--color-surface);
+  transition: background-color 0.2s;
+}
+
+.calendar-day:hover {
+  background-color: var(--color-surface-hover);
+}
+
+.calendar-day-number {
+  text-align: right;
+  padding: 5px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.calendar-events {
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.calendar-event {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: white;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.calendar-event:hover {
+  transform: scale(1.02);
+}
+
+.calendar-day.other-month {
+  background: #f8f9fa;
+  color: #adb5bd;
+}
+
+.calendar-day.today {
+  background: #e3f2fd;
+  font-weight: bold;
+}
+
+/* Modal Styles */
+.modal-content {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.modal-header {
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+}
+
+.modal-body {
+  background-color: var(--color-surface);
+}
+
+/* Form Styles */
+.form-label {
+  color: var(--color-text-primary);
+}
+
+.form-control:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 0.2rem rgba(var(--color-primary-rgb), 0.25);
+}
+
+/* Dashboard Styles */
+.dashboard {
+  background-color: var(--color-surface);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-md);
+}
+
+.stats-icon {
+  font-size: 2rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+/* List Group Styles */
+.list-group-item {
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.list-group-item:hover {
+  background-color: var(--color-surface-hover);
+}
+
+/* Event Icon Styles */
+.event-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: white;
+  font-size: 0.8rem;
+}
+
+body.dark-mode, .dark-mode {
+  background-color: #181818 !important;
+  color: #f1f1f1 !important;
+}
+
+body.dark-mode .card,
+body.dark-mode .calendar-container,
+body.dark-mode .dashboard,
+body.dark-mode .main-container {
+  background-color: #232323 !important;
+  color: #f1f1f1 !important;
+  border-color: #333 !important;
+}
+
+body.dark-mode .card,
+body.dark-mode .card-header,
+body.dark-mode .card-body,
+body.dark-mode .list-group-item {
+  background-color: #232323 !important;
+  color: #f1f1f1 !important;
+  border-color: #333 !important;
+}
+
+body.dark-mode .calendar-header,
+body.dark-mode .calendar-weekdays,
+body.dark-mode .calendar-day {
+  background-color: #232323 !important;
+  color: #f1f1f1 !important;
+  border-color: #333 !important;
+}
+
+body.dark-mode .calendar-day.other-month {
+  background: #181818 !important;
+  color: #888 !important;
+}
+
+body.dark-mode .calendar-day.today {
+  background: #2a3b4d !important;
+  color: #fff !important;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: #f1f1f1 !important;
+}
+
+body.dark-mode .btn,
+body.dark-mode .form-control,
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background-color: #232323 !important;
+  color: #f1f1f1 !important;
+  border-color: #444 !important;
+}
+
+body.dark-mode .topbar,
+body.dark-mode .sidebar {
+  background-color: #232323 !important;
+  color: #f1f1f1 !important;
+  border-color: #333 !important;
+}
+
+body.dark-mode .dashboard {
+  background: #232323 !important;
+  color: #f1f1f1 !important;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.25) !important;
+}
+
+body.dark-mode .main-container,
+body.dark-mode .dashboard,
+body.dark-mode .calendar-container,
+body.dark-mode .card,
+body.dark-mode .feature-card,
+body.dark-mode .testimonial-card,
+body.dark-mode .pricing-card {
+  border-radius: 24px !important;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.35) !important;
+  border: 2px solid #444 !important;
+  background: #181818 !important;
+  color: #fff !important;
+}
+
+body.dark-mode .card-header,
+body.dark-mode .card-body,
+body.dark-mode .list-group-item {
+  background: #181818 !important;
+  color: #fff !important;
+  border-color: #444 !important;
+}
+
+body.dark-mode .calendar-header,
+body.dark-mode .calendar-weekdays,
+body.dark-mode .calendar-day {
+  background-color: #232323 !important;
+  color: #f1f1f1 !important;
+  border-color: #333 !important;
+}
+
+body.dark-mode .calendar-day.other-month {
+  background: #181818 !important;
+  color: #888 !important;
+}
+
+body.dark-mode .calendar-day.today {
+  background: #2a3b4d !important;
+  color: #fff !important;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: #fff !important;
+}
+
+body.dark-mode .btn,
+body.dark-mode .form-control,
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background-color: #232323 !important;
+  color: #f1f1f1 !important;
+  border-color: #444 !important;
+}
+
+body.dark-mode .topbar,
+body.dark-mode .sidebar {
+  background-color: #232323 !important;
+  color: #f1f1f1 !important;
+  border-color: #333 !important;
+}
