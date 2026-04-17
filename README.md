@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task Management System
 
 A modern web application for managing tasks, projects, and team collaboration.
@@ -133,3 +134,6 @@ src/
 ## License
 
 This project is licensed under the MIT License.
+=======
+# Task-Flow
+>>>>>>> 4b878f30dbde0b4341463703ad4e63b42d689430
